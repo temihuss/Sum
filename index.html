@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>My first javascript</h1>
+    <div class="container">
+        <div class="summation">
+            <h2>Sum of two numbers</h2>
+            First Number: <input type="number" id="num1"> <br> <br>
+            Second Number: <input type="number" id="num2"> <br> <br>
+            <button onclick="mySum()">Sum</button>
+
+            <p id="result"></p>
+        </div>
+
+        <div class="last_digit">
+            <h2>Last Digit Check</h2>
+            First Number: <input type="number" id="num3"> <br> <br>
+            Second Number: <input type="number" id="num4"> <br> <br>
+            Third Number: <input type="number" id="num5"> <br> <br>
+
+            <button onclick="lastDigitCheck()">Check Last Digit</button>
+            <p id="lastresult"></p>
+        </div>
+
+        <div class="sqrt">
+            <h2>Square root or square of a number</h2>
+
+            <input type="text" placeholder="Enter a number..." oninput="operation(this.value)"> <br> <br>
+             <p id="text"></p>
+            Square Root:<p id="root"></p><br> <br>
+            Square Number:<p id="square"></p>
+           
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
